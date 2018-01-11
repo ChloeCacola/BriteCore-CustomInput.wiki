@@ -29,9 +29,9 @@ _certain elements are not styled/perfected for sake of time_
 
 **What I would add**
 <br>
-I'd add subtle animations that are elegant and smooth upon user clicking, as well as for when the page loads.
+Aside from polishing, I'd add subtle animations that are elegant and smooth upon user clicking, as well as for when the page loads.
 Slight shadows to give more feeling of depth.
-Fun pop-ups that give hints to help the user work.
+Also, professionally styled pop-ups that give hints to help the user work.
 
 <br>
 <br>
@@ -51,3 +51,18 @@ Plain javascript (app.js) is used for the following:
 
 3.  The function `fieldTypeSelected` will also change the input name, type etc of 'Field Details' based on what ID (e.g. 'text') was selected. 
 
+4. Custom Validation - to involve a boolean set up to check if a regex pattern is valid.
+
+**Additional thoughts**<br>
+Most likely validation, not only involving custom regex patterns, would be a necessity here.  There are npm packages which I've dabbled in that may come in handy here.  
+
+### VUE
+_it has been a pleasure to learn about vue for this project_
+<br>
+Vue.js is currently used for the following:
+1. Reference name auto-generation.  (refNameGenerator.js)  While typing in the Display Label, there is a live update inside of reference name, which takes the user entered input and transforms it into camelCase.  **I opted for this instead of onBlur**
+
+**To be added**
+1.  Filtering through Field Types.  User types in their search under Field Types and searches not matching the user's input will be eliminated.  This may be based on title only.
+
+2.  Tag list generation.  User selects a Tag Group, and a list is generated to the right.  
